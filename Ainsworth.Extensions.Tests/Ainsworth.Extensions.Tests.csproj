@@ -34,8 +34,8 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Ainsworth.Extensions\Ainsworth.Extensions.csproj">
-      <!-- Test the .NET Standard version. All other are proper subsets. -->
-      <SetTargetFramework>TargetFramework=netstandard2.0</SetTargetFramework>
+      <!-- Keep .NET Standard coverage on .NET 8 and exercise newer APIs on .NET 10. -->
+      <SetTargetFramework Condition="'$(TargetFramework)' == 'net8.0'">TargetFramework=netstandard2.0</SetTargetFramework>
     </ProjectReference>
   </ItemGroup>
 
