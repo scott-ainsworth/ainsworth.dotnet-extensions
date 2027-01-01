@@ -26,14 +26,14 @@ The motivation behind this class library is to add expressiveness of chaining to
 | Extension Method | Underlying .NET library Implementation |
 |------------------|----------------------------------------|
 | `ParseInt(s)`  | [`Int32.Parse(s)`](https://learn.microsoft.com/en-us/dotnet/api/system.int32.parse#system-int32-parse(system-string)) |
-| `IsDigit(c)` | [`Char.IsDigit(c)`](https://learn.microsoft.com/en-us/dotnet/api/system.char.isdigit#system-char-isdigit(system-char)) |
-| `IsLetter(c, index)` | [`Char.IsLetter(c, index)`](https://learn.microsoft.com/en-us/dotnet/api/system.char.isletter#system-char-isletter(system-string-system-int32)) |
+| `c.IsDigit()` | [`Char.IsDigit(c)`](https://learn.microsoft.com/en-us/dotnet/api/system.char.isdigit#system-char-isdigit(system-char)) |
+| `s.IsLetter(index)` | [`Char.IsLetter(s, index)`](https://learn.microsoft.com/en-us/dotnet/api/system.char.isletter#system-char-isletter(system-string-system-int32)) |
 | `n.ToLong()` | [ `(long)n` ](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/conversions#1032-explicit-numeric-conversions) |
 
 ## Usage
 
 ```C#
-using Ainsworth.System.Chaining;
+using Ainsworth.Extensions;
 
 var c = 'x';
 var b = c.IsLetter();
